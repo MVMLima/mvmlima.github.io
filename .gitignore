@@ -1,0 +1,11 @@
+.quarto/
+**/*.quarto_ipynb
+.Rproj.user
+.Rhistory
+.RData
+.DS_Store
+
+/.quarto/
+
+# previews locais
+preview_*.png

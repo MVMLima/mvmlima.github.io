@@ -1,0 +1,35 @@
+---
+title: "Marcos Malveira"
+about:
+  template: trestles
+  image: images/foto.jpg
+  image-shape: round
+  image-width: 13em
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/marcosmalveiraa
+    - icon: file-earmark-person
+      text: Currículo Lattes
+      href: http://lattes.cnpq.br/2896276185689757
+    - icon: github
+      text: GitHub
+      href: https://github.com/MVMLima
+    - icon: envelope
+      text: E-mail
+      href: mailto:mvmlima@hotmail.com
+---
+
+Sou **enfermeiro e epidemiologista**, doutor em Ciências da Saúde pela Faculdade de Medicina do ABC, com MBA em Ciência de Dados pelo ICMC-USP. Trabalho no Departamento de Vigilância em Saúde da Secretaria de Estado de Saúde do Acre (SESACRE), com análise de situação de saúde, investigação de surtos e resposta a emergências em saúde pública.
+
+Fui formado pelo **EpiSUS Avançado** (Programa de Treinamento em Epidemiologia Aplicada aos Serviços do SUS, SVS/MS, 18ª turma) e atuo como tutor do EpiSUS Intermediário Nordeste 2026, no IGM/Fiocruz Bahia, e como instrutor do EpiCV em Cabo Verde. Minha área de interesse é a **modelagem de doenças transmissíveis** — séries temporais, previsão de incidência e nowcasting aplicados à vigilância — e o uso de **IA generativa** como apoio à análise de dados e à redação técnica em saúde pública.
+
+**Publicações selecionadas**
+
+- **Lima, M.V.M.** & Laporta, G.Z. Evaluation of the Models for Forecasting Dengue in Brazil from 2000 to 2017: An Ecological Time-Series Study. *Insects*, 2020.
+
+- **Lima, M.V.M.** & Laporta, G.Z. Avaliação de modelos de predição para ocorrência de malária no estado do Amapá, 1997–2016. *Epidemiologia e Serviços de Saúde*, 2021.
+
+- Prado, P.R.; Gimenes, F.R.E.; **Lima, M.V.M.**; et al. Fatores de risco para óbito por COVID-19 no Acre, 2020: coorte retrospectiva. *Epidemiologia e Serviços de Saúde*, 2021.
+
+[Ver todas as publicações](publicacoes.qmd) \| [Investigações de campo](campo.qmd) \| [Modelagem](modelagem.qmd) \| [Currículo completo](cv.qmd)

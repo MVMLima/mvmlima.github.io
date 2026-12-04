@@ -1,0 +1,42 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Marcos Malveira"
+  description: "Epidemiologista de campo e enfermeiro — vigilância em saúde no Acre"
+  site-url: https://mvmlima.github.io/
+  navbar:
+    left:
+      - href: index.qmd
+        text: Início
+      - href: publicacoes.qmd
+        text: Publicações
+      - href: campo.qmd
+        text: Investigações de campo
+      - href: modelagem.qmd
+        text: Modelagem
+      - href: projetos.qmd
+        text: Projetos
+      - href: cv.qmd
+        text: CV
+      - href: contato.qmd
+        text: Contato
+    right:
+      - icon: github
+        href: https://github.com/MVMLima
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/marcosmalveiraa
+        aria-label: LinkedIn
+  page-footer:
+    left: "© 2026 Marcos Venicius Malveira de Lima"
+    right: "Feito com [Quarto](https://quarto.org)"
+
+format:
+  html:
+    lang: pt-BR
+    theme: cosmo
+    css: styles.css
+    toc: false
+    link-external-newwindow: true

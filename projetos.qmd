@@ -1,0 +1,26 @@
+---
+title: "Projetos"
+---
+
+## Monitoramento de infodemia — SVI-AC
+
+Sistema de vigilância de desinformação em saúde no Acre, com coleta automatizada de menções públicas, classificação por tema e geração de alertas periódicos para a equipe de vigilância.
+
+## IA aplicada à epidemiologia
+
+Curso de **12 horas** — "Prompts para IA aplicada à Epidemiologia", na SESACRE em parceria com a SEAD — sobre uso de IA generativa com método no trabalho de vigilância: definição do problema, construção do prompt, verificação da resposta e limites de confidencialidade dos dados.
+
+Também sou autor da proposta **"Análise de Dados com Inteligência Artificial para Epidemiologistas de Campo"** (60 h), que cobre limpeza de bases do SINAN, SIM e SIVEP-Gripe, análise com R e Python e introdução a modelos preditivos.
+
+## Curso de Inteligência Epidemiológica
+
+Curso de 60 horas, em seis módulos, voltado a profissionais da vigilância em saúde: análise de situação de saúde, indicadores, investigação de surtos, modelagem e uso de dados para decisão.
+
+## Ensino e formação
+
+- **Tutor** — EpiSUS Intermediário Nordeste 2026, IGM/Fiocruz Bahia.
+- **Instrutor** — EpiCV Intermediário, Cabo Verde.
+- **Instrutor** — Prompts de IA aplicada ao serviço público (2026–presente).
+- **Instrutor** — Curso Básico de R, Universidade Federal do Acre (2024, 90 h).
+- **Instrutor** — Módulo de linkage de bases de dados, EpiSUS (2024, 20 h).
+- **Docente** — Epidemiologia e Bioestatística (FAMETA) e elaboração de projetos de pesquisa (FESPAC).

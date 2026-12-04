@@ -1,0 +1,41 @@
+/* css styles */
+
+.navbar {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.01em;
+}
+
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.about-entity {
+  text-align: left;
+}
+
+.quarto-about-trestles .about-entity h2 {
+  font-size: 2.1rem;
+}
+
+/* sem foto, a coluna de identidade pode ser mais estreita */
+@media (min-width: 768px) {
+  .quarto-about-trestles .about-entity {
+    flex: 0 0 30% !important;
+  }
+}
+
+
+/* links da coluna de identidade em pilha uniforme */
+.quarto-about-trestles .about-entity .about-links {
+  flex-direction: column !important;
+  width: 100% !important;
+  gap: .55em !important;
+}
+.quarto-about-trestles .about-entity .about-link {
+  width: 100%;
+  box-sizing: border-box;
+}

@@ -1,0 +1,32 @@
+---
+title: "Modelagem epidemiológica"
+---
+
+Trabalho com modelos que tentam responder a uma pergunta prática da vigilância: **quantos casos vão acontecer, e quantos já aconteceram mas ainda não foram notificados?**
+
+## Previsão de doenças transmissíveis
+
+Meu doutorado (FMABC, 2016–2021) avaliou modelos de previsão para **dengue, malária e leishmaniose** no Brasil, em estudo ecológico de séries temporais. A pergunta era menos "qual modelo é melhor" e mais "qual modelo continua útil quando muda o regime de transmissão" — porque um modelo que acerta o passado e falha no surto não serve para a vigilância.
+
+- **Lima, M.V.M.** & Laporta, G.Z. Evaluation of the Models for Forecasting Dengue in Brazil from 2000 to 2017: An Ecological Time-Series Study. *Insects*, 2020.
+- **Lima, M.V.M.** & Laporta, G.Z. Avaliação de modelos de predição para ocorrência de malária no estado do Amapá, 1997–2016. *Epidemiologia e Serviços de Saúde*, 2021.
+
+## Nowcasting de SRAG
+
+O **nowcasting-sus** é um pacote em R (com biblioteca Python) que estima a incidência recente de síndrome respiratória aguda grave a partir do SIVEP-Gripe, corrigindo o atraso entre a data de início dos sintomas e a data de digitação. Sem essa correção, as últimas semanas sempre parecem estar caindo — e a queda é artefato de notificação, não epidemiologia.
+
+O projeto é aberto, com integração contínua e publicação no PyPI.
+
+- [Repositório no GitHub](https://github.com/MVMLima/nowcasting-sus)
+
+## Base computacional
+
+O **MBA em Ciência de Dados (ICMC-USP)** é o que sustenta a parte de engenharia: manipulação de bases grandes, validação de modelos, automação de rotinas e reprodutibilidade. Na prática, isso aparece em pipelines que rodam sozinhos e geram o mesmo resultado quando alguém reexecuta seis meses depois.
+
+## Métodos que uso
+
+- Séries temporais e modelos de previsão com dados de notificação.
+- Nowcasting e correção de atraso de notificação.
+- Regressão logística e modelos de Machine Learning para fatores associados.
+- Análise espacial e de conglomerados em inquéritos.
+- IA generativa como copiloto na escrita de código, revisão e redação técnica — sempre com verificação do resultado.

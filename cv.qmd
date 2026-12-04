@@ -1,0 +1,69 @@
+---
+title: "CV"
+---
+
+**Marcos Venicius Malveira de Lima**
+Enfermeiro \| Doutor em Ciências da Saúde \| Especialista em Epidemiologia de Campo
+
+[mvmlima\@hotmail.com](mailto:mvmlima@hotmail.com) \| [LinkedIn](https://www.linkedin.com/in/marcosmalveiraa) \| [Lattes](http://lattes.cnpq.br/2896276185689757)
+
+## Perfil
+
+Enfermeiro e epidemiologista com atuação em vigilância em saúde no estado do Acre, investigação de surtos e resposta a emergências. Formado pelo EpiSUS Avançado (SVS/MS). Experiência em análise de dados com R e Python, séries temporais e modelagem de doenças transmissíveis.
+
+## Formação
+
+| Curso | Instituição | Período |
+|---|---|---|
+| Doutorado em Ciências da Saúde | Faculdade de Medicina do ABC | 2016–2021 |
+| MBA em Ciência de Dados | ICMC-USP | 2022–2023 |
+| Graduação em Direito | Universidade Federal do Acre | 2014–2019 |
+| Mestrado em Saúde Coletiva | Universidade Federal do Acre | 2008–2009 |
+| Graduação em Enfermagem | Universidade Federal do Acre | 2001–2006 |
+
+## Formação complementar
+
+| Curso | Instituição | Ano | CH |
+|---|---|---|---|
+| EpiSUS Avançado | SVS/MS | 2022–2024 | 2 anos |
+| EpiSUS Fundamental | SVS/MS | 2018 | 176 h |
+| Epidemiologia Molecular em Doenças Infecciosas | FIOCRUZ Salvador | 2023 | 48 h |
+| Preparação e Resposta às Emergências em Saúde Pública | MS | 2021 | 60 h |
+| Análise de Séries Temporais em Estudos Epidemiológicos | CEAP/FSP-USP | 2019 | 20 h |
+| Epidemiologia em Saúde Ambiental | IESC | 2018 | 75 h |
+
+## Atuação profissional
+
+| Cargo/Função | Local | Período |
+|---|---|---|
+| Assessor Técnico do Departamento de Vigilância em Saúde | SESACRE | 2026–presente |
+| Enfermeiro — Vigilância em Saúde | SESACRE | 2008–presente |
+| Coordenador Interino do CIEVS | SESACRE | 2020–2022 |
+| Assessor Técnico da Diretoria de Vigilância em Saúde | SESACRE | 2017–2018 |
+| Diretor Interino da Diretoria de Vigilância em Saúde | SESACRE | jan–fev 2018 |
+| Gerente Interino de Vigilância Ambiental e Controle de Endemias | SESACRE | 2017 |
+
+## Experiência docente
+
+| Atividade | Instituição | Período |
+|---|---|---|
+| Tutor — EpiSUS Intermediário Nordeste | IGM/Fiocruz Bahia | 2026 |
+| Instrutor — EpiCV Intermediário | Cabo Verde | 2025–presente |
+| Instrutor — Prompts de IA aplicada ao serviço público | SESACRE | 2026–presente |
+| Instrutor — Prompts para IA aplicada à Epidemiologia (12 h) | SESACRE/SEAD | 2026 |
+| Instrutor — Curso Básico de R (90 h) | UFAC | 2024 |
+| Instrutor — Linkage de Bases de Dados (20 h) | EpiSUS/SVS-MS | 2024 |
+| Docente — Epidemiologia e Bioestatística | FAMETA | — |
+| Docente — Elaboração de Projetos de Pesquisa | FESPAC | — |
+
+## Competências técnicas
+
+- **Análise de dados:** R (séries temporais, modelagem, regressão logística, análise espacial), Python, Quarto.
+- **Modelagem epidemiológica:** previsão de incidência, nowcasting com correção de atraso de notificação, avaliação de modelos.
+- **IA aplicada:** IA generativa como copiloto de análise e redação técnica; construção e verificação de prompts; limites de confidencialidade de dados.
+- **Sistemas de informação:** Sinan, SIM, SIVEP-Gripe, SIASI, REDCap, TabNet/Datasus.
+- **Vigilância em saúde:** monitoramento de níveis endêmicos, análise de situação de saúde, indicadores epidemiológicos, investigação de surtos e comunicação de risco.
+
+## Idiomas
+
+Português (nativo) \| Inglês (razoável) \| Espanhol (razoável)
